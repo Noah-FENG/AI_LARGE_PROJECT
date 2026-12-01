@@ -1,0 +1,47 @@
+USER: Reach the exit with exactly 12 points.
+BOT : Mission accepted: reach the exit with exactly 12 points.   -> Goal(mission='exact_total', target=12, digit=None)
+
+USER: Get to the exit in as few steps as possible.
+BOT : Mission accepted: reach the exit in as few steps as possible.   -> Goal(mission='fewest_steps', target=None, digit=None)
+
+USER: Reach the exit collecting as many ones as possible.
+BOT : Mission accepted: reach the exit collecting as many 1s as possible.   -> Goal(mission='most_copies', target=None, digit=1)
+
+USER: Collect as many as you can
+BOT : Which digit should I collect?
+USER: sevens
+BOT : Mission accepted: reach the exit collecting as many 7s as possible.   -> Goal(mission='most_copies', target=None, digit=7)
+
+USER: Collect as many as you can
+BOT : Which digit should I collect?
+USER: 12
+BOT : 12 is not a digit; it must be an integer from 0 to 9. Which digit should I collect?
+USER: 3
+BOT : Mission accepted: reach the exit collecting as many 3s as possible.   -> Goal(mission='most_copies', target=None, digit=3)
+
+USER: Reach the exit with exactly -5 points
+BOT : -5 is negative; the target must be a nonnegative integer. What exact total should I reach?
+USER: twenty-one
+BOT : Mission accepted: reach the exit with exactly 21 points.   -> Goal(mission='exact_total', target=21, digit=None)
+
+USER: I need exactly 12.5 points
+BOT : 12.5 is not an integer. What exact total should I reach?
+USER: 13
+BOT : Mission accepted: reach the exit with exactly 13 points.   -> Goal(mission='exact_total', target=13, digit=None)
+
+USER: I want a total of 12 or 15
+BOT : I found several values (12, 15). What exact total should I reach?
+USER: 15
+BOT : Mission accepted: reach the exit with exactly 15 points.   -> Goal(mission='exact_total', target=15, digit=None)
+
+USER: Get the most points
+BOT : Your request mixes exact_total and most_copies. I can (1) reach the exit with an exact total of points, (2) reach the exit in as few steps as possible, or (3) collect as many copies of one digit as possible. Which mission do you want?
+USER: exact total
+BOT : What exact total should I reach?
+USER: 10
+BOT : Mission accepted: reach the exit with exactly 10 points.   -> Goal(mission='exact_total', target=10, digit=None)
+
+USER: hello robot
+BOT : Sorry, I did not recognise a mission. I can (1) reach the exit with an exact total of points, (2) reach the exit in as few steps as possible, or (3) collect as many copies of one digit as possible. Which mission do you want?
+USER: 2
+BOT : Mission accepted: reach the exit in as few steps as possible.   -> Goal(mission='fewest_steps', target=None, digit=None)

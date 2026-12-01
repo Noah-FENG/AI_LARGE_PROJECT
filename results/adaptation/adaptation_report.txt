@@ -1,0 +1,10 @@
+(A) Re-planning inside one run (fewest steps): the robot observes an alarm,
+    its estimate of the remaining moves goes up, and it changes its route.
+board 3: at (0, 5) alarm=True, worlds 935 -> 143, estimate 6 -> 7 moves
+old route [(0, 5), (1, 5), (2, 5), (3, 5), (4, 5), (5, 5)]
+new route [(0, 5), (0, 4), (1, 4), (2, 4), (2, 5), (3, 5), (4, 5), (5, 5)]
+
+(B) Retries on the same board. Reset: position, score, moves, collected cells.
+    Kept (disclosed): alarm readings / consistent worlds and the digit memory.
+reach the exit in as few steps as possible: mean moves per attempt [12.9, 10.0, 10.0], success [1.0, 1.0, 1.0], attempt 2 shorter on 64/100 boards
+reach the exit with exactly 12 points: mean moves per attempt [17.42, 10.02, 10.02], success [1.0, 1.0, 1.0], attempt 2 shorter on 100/100 boards

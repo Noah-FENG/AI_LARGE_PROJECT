@@ -1,0 +1,18 @@
+{
+  "threshold": 0.9753038883209229,
+  "max_risk": 0.001,
+  "dev": {
+    "accuracy": 0.989,
+    "coverage": 0.9526666666666667,
+    "risk": 0.0008747375787263589,
+    "accepted_errors": 5,
+    "all_errors": 66
+  },
+  "test": {
+    "accuracy": 0.9927,
+    "coverage": 0.9528,
+    "risk": 0.0004198152812762146,
+    "accepted_errors": 4,
+    "all_errors": 73
+  }
+}

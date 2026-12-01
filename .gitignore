@@ -221,3 +221,6 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# MNIST is downloaded automatically by src/classifier.py
+data/mnist.npz

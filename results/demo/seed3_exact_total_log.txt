@@ -1,0 +1,21 @@
+[00] pos=(0, 0) moves left=40 score= 0 worlds=2208 | MOVE: explore (0, 1) to find digits summing to 12
+[01] pos=(0, 1) moves left=39 score= 0 worlds=1982 | MOVE: skip 9: not part of an exact-sum plan yet; explore (0, 2) to find digits summing to 12
+[02] pos=(0, 2) moves left=38 score= 0 worlds=1612 | MOVE: skip 7: not part of an exact-sum plan yet; explore (0, 3) to find digits summing to 12
+[03] pos=(0, 3) moves left=37 score= 0 worlds=1265 | MOVE: skip 0: worth no points; explore (0, 4) to find digits summing to 12
+[04] pos=(0, 4) moves left=36 score= 0 worlds= 935 | MOVE: skip 1: not part of an exact-sum plan yet; explore (0, 5) to find digits summing to 12
+[05] pos=(0, 5) moves left=35 score= 0 worlds= 143 | COLLECT: collect 5 (conf 1.000 >= tau), part of plan 5+7=12
+[06] pos=(0, 5) moves left=35 score= 5 worlds= 143 | MOVE: plan 7=7 via [(0, 2)] (~13 moves)
+[07] pos=(0, 4) moves left=34 score= 5 worlds= 143 | MOVE: plan 7=7 via [(0, 2)] (~12 moves)
+[08] pos=(0, 3) moves left=33 score= 5 worlds= 143 | MOVE: plan 7=7 via [(0, 2)] (~11 moves)
+[09] pos=(0, 2) moves left=32 score= 5 worlds= 143 | COLLECT: collect 7 (conf 0.985 >= tau), part of plan 7=7
+[10] pos=(0, 2) moves left=32 score=12 worlds= 143 | MOVE: target 12 reached, go to exit: explore (1, 2) (estimated 8 moves = 1 certified + 7 optimistic)
+[11] pos=(1, 2) moves left=31 score=12 worlds= 135 | MOVE: skip 7: target already reached; target 12 reached, go to exit: explore (1, 3) (estimated 7 moves = 1 certified + 6 optimistic)
+[12] pos=(1, 3) moves left=30 score=12 worlds= 126 | MOVE: skip 0: target already reached; target 12 reached, go to exit: explore (1, 4) (estimated 6 moves = 1 certified + 5 optimistic)
+[13] pos=(1, 4) moves left=29 score=12 worlds= 126 | MOVE: skip 8: target already reached; target 12 reached, go to exit: explore (2, 3) (estimated 7 moves = 2 certified + 5 optimistic)
+[14] pos=(1, 3) moves left=28 score=12 worlds= 126 | MOVE: target 12 reached, go to exit: explore (2, 3) (estimated 6 moves = 1 certified + 5 optimistic)
+[15] pos=(2, 3) moves left=27 score=12 worlds= 109 | MOVE: skip 9: target already reached; target 12 reached, go to exit: explore (2, 4) (estimated 5 moves = 1 certified + 4 optimistic)
+[16] pos=(2, 4) moves left=26 score=12 worlds=  88 | MOVE: skip 3 (conf 0.896 < tau 0.975); target 12 reached, go to exit: certified route of 4 moves
+[17] pos=(3, 4) moves left=25 score=12 worlds=  78 | MOVE: skip 1: target already reached; target 12 reached, go to exit: certified route of 3 moves
+[18] pos=(4, 4) moves left=24 score=12 worlds=  66 | MOVE: skip 8: target already reached; target 12 reached, go to exit: certified route of 2 moves
+[19] pos=(5, 4) moves left=23 score=12 worlds=  55 | MOVE: skip 1: target already reached; target 12 reached, go to exit: certified route of 1 moves
+OUTCOME: success | moves=18 | score=12 | copies=0 | collected={(0, 5): 5, (0, 2): 7}

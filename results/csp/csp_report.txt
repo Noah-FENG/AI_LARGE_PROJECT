@@ -1,0 +1,5 @@
+accepted by backtracking: [(1, 4), (2, 2), (5, 0)] (22 search nodes)
+rejected: [(1, 2), (4, 2), (4, 5)] -> ['C2: protected cell(s) [(4, 5)] are prohibited', 'C3: no safe, alarm-free route from S to E']
+rejected: [(0, 4), (4, 3), (4, 4)] -> ['C3: no safe, alarm-free route from S to E']
+layouts satisfying C1+C2: C(30,3) = 4060, also satisfying C3: 2208
+1000 backtracking runs: all valid = True, mean search nodes = 33.7
