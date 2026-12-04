@@ -20,7 +20,7 @@ from classifier import ROOT, DigitClassifier, load_mnist
 from csp import backtracking_layout, check_layout, make_board, rejection_layout, valid_layouts
 from game import ALL_CELLS, EXIT, START, Goal, bfs
 from robot import is_replan, run_episode
-from visualize import board_figure, draw_layout, draw_step, legend
+from visualize import board_figure, draw_layout, draw_step, layout_legend, legend
 
 RESULTS = ROOT / "results"
 _, _, POOL_X, POOL_Y = load_mnist()
@@ -55,7 +55,8 @@ def csp_experiment():
     fig, axes = plt.subplots(1, 3, figsize=(13, 5.8))
     for ax, cells in zip(axes, (sorted(accepted), c2, c3)):
         draw_layout(ax, cells)
-    fig.subplots_adjust(top=0.8, bottom=0.05, left=0.03, right=0.98, wspace=0.12)
+    layout_legend(fig)
+    fig.subplots_adjust(top=0.8, bottom=0.1, left=0.03, right=0.98, wspace=0.12)
     out.mkdir(parents=True, exist_ok=True)
     fig.savefig(out / "accepted_vs_rejected.png", dpi=150)
     save(lines, out, "csp_report.txt")

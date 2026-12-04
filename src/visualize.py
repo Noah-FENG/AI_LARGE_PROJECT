@@ -48,12 +48,16 @@ def labels_s_e(ax):
 
 
 def draw_layout(ax, cells):
-    """CSP figure: protected cells, prohibited cells, alarms and the alarm-free route."""
+    """CSP figure: protected cells, prohibited cells, alarms and the alarm-free route.
+    Fill = what the cell is (prohibited / alarm / free); protected cells (S, E and their
+    neighbours) get a blue border on top, so a protected cell that would alarm stays visible."""
     problems = check_layout(cells)
     for cell in ALL_CELLS:
-        color = RED if cell in cells else BLUE + "33" if cell in PROTECTED else \
-            YELLOW if has_alarm(cell, set(cells)) else LIGHT
+        color = RED if cell in cells else YELLOW if has_alarm(cell, set(cells)) else \
+            BLUE + "33" if cell in PROTECTED else LIGHT
         fill(ax, cell, color)
+    for r, c in PROTECTED:
+        ax.add_patch(Rectangle((c + .06, r + .06), .88, .88, fill=False, edgecolor=BLUE, lw=2.5))
     for cell in cells:
         cross(ax, cell, "#a00000", 2.5)
     line(ax, alarm_free_route(set(cells)) or [], "#2e8b57")
@@ -90,6 +94,14 @@ def draw_step(ax, step, board=None, route_color=BLUE):
     title = f"pos={step.position}, moves left={step.moves_left}, score={step.score}{worlds} | " \
             f"{step.action}: {step.reason}"
     setup(ax, textwrap.fill(title, 75))
+
+
+def layout_legend(fig):
+    """Colour legend for the CSP layout figure (draw_layout)."""
+    items = [Patch(facecolor=BLUE + "33", edgecolor=BLUE, lw=2, label="protected: S, E, neighbours (blue border)"),
+             Patch(color=RED, label="prohibited"), Patch(color=YELLOW, label="would raise an alarm"),
+             plt.Line2D([], [], color="#2e8b57", lw=2.5, label="alarm-free route S -> E")]
+    fig.legend(handles=items, loc="lower center", ncol=4, fontsize=8, frameon=False)
 
 
 def legend(fig):
